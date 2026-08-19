@@ -1,2 +1,2 @@
 # nmap-web-port-scanner
-Web-based network port scanner built with Python, Flask and Nmap, featuring authentication, input validation, scan scheduling, XML parsing and scan history.
+Portfolio case study of a web-based network port scanner integrating Python, Flask and Nmap, with authentication, validation, scan scheduling and structured results.
